@@ -4,9 +4,6 @@ using System.Collections.Generic;
 using System.Linq;
 using TMPro;
 using Unity.Mathematics;
-using Unity.VisualScripting;
-using Unity.VisualScripting.Antlr3.Runtime.Misc;
-using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
 using Random = UnityEngine.Random;
@@ -32,7 +29,7 @@ public class GameManager : MonoBehaviour
     public bool isFading;
     public bool IsPaused
     { 
-        get { return IsPaused; }
+        get { return isPaused; }
         set { isPaused = value; }
     }
     public bool isInventoryOpen = false;
