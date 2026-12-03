@@ -3,7 +3,7 @@
 Demo di un survival horror in terza persona ispirato ai primi Resident Evil, sviluppata in **Unity** con **C#**.
 Questo repository raccoglie gli script principali che ho scritto per il progetto.
 
-![Screenshot del gioco](<img width="1280" height="719" alt="Screenshot 2026-12-03 151505" src="https://github.com/user-attachments/assets/cb670cec-383f-4e4c-8bce-41c96a57e54e" />)
+![Screenshot del gioco](https://github.com/user-attachments/assets/cb670cec-383f-4e4c-8bce-41c96a57e54e)
 
 ▶️ **Video di gameplay:** [https://www.youtube.com/watch?v=o6Ue-6Mgzmg]
 
