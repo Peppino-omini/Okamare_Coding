@@ -1,57 +1,57 @@
-# Okamare – Demo survival horror a telecamere fisse
+# Okamare – Fixed-Camera Survival Horror Demo
 
-Demo di un survival horror in terza persona ispirato ai primi Resident Evil, sviluppata in **Unity** con **C#**.
-Questo repository raccoglie gli script principali che ho scritto per il progetto.
+A third-person survival horror demo inspired by the classic Resident Evil games, developed in **Unity** with **C#**.
+This repository contains the main scripts I wrote for the project.
 
-![Screenshot del gioco](https://github.com/user-attachments/assets/cb670cec-383f-4e4c-8bce-41c96a57e54e)
+![Game screenshot](https://github.com/user-attachments/assets/cb670cec-383f-4e4c-8bce-41c96a57e54e)
 
-▶️ **Video di gameplay:** [https://www.youtube.com/watch?v=o6Ue-6Mgzmg]
+▶️ **Gameplay video:** [Watch on YouTube](https://www.youtube.com/watch?v=o6Ue-6Mgzmg)
 
-## Caratteristiche principali
+## Features
 
-- **Telecamere fisse dinamiche:** il passaggio tra le telecamere avviene tramite zone trigger e tiene conto della direzione del giocatore
-- **Controlli "tank" classici:** movimento e rotazione rispetto al personaggio, corsa e girata rapida di 180° (quick turn)
-- **Sistema di mira e sparo:** layer di animazione dedicato alla mira, con fusione graduale, gestione delle munizioni e aggiornamento della UI
-- **Inventario a slot:** raccolta delle armi, equipaggiamento dall'inventario e pausa del gioco mentre è aperto
-- **Interazioni ambientali:** esame di oggetti e porte con descrizioni testuali, porte chiuse a chiave
-- **Passi dinamici:** il suono dei passi cambia in base alla superficie, rilevata con un raycast
+- **Dynamic fixed cameras:** camera switching is handled through trigger zones and takes the player's direction into account
+- **Classic "tank" controls:** character-relative movement and rotation, running and a 180° quick turn
+- **Aiming and shooting system:** dedicated animation layer for aiming with smooth blending, ammo management and UI updates
+- **Slot-based inventory:** weapon pickup, equipping from the inventory and game pause while it is open
+- **Environmental interactions:** examinable objects and doors with text descriptions, locked doors
+- **Dynamic footsteps:** footstep sounds change based on the ground surface, detected with a raycast
 
-## Script
+## Scripts
 
-| Script | Cosa fa |
+| Script | Description |
 |---|---|
-| `GameManager.cs` | Gestore centrale (singleton): interazioni, inventario, pausa, UI, audio dei passi, contatore FPS |
-| `PlayerManager.cs` | Movimento basato su Rigidbody, animazioni (Animator), mira e sparo |
-| `Controls.cs` | Lettura dell'input del giocatore, con supporto a tastiera e mouse |
-| `CameraSwitch.cs` | Cambio di telecamera tramite trigger |
-| `Door.cs` | Interazione con le porte, porte chiuse e chiavi richieste |
-| `PropInteraction.cs` | Esame degli oggetti con testo descrittivo |
-| `Weapon.cs` | Dati delle armi raccoglibili |
+| `GameManager.cs` | Central manager (singleton): interactions, inventory, pause, UI, footstep audio, FPS counter |
+| `PlayerManager.cs` | Rigidbody-based movement, animations (Animator), aiming and shooting |
+| `Controls.cs` | Player input handling, with keyboard and mouse support |
+| `CameraSwitch.cs` | Trigger-based camera switching |
+| `Door.cs` | Door interaction, locked doors and required keys |
+| `PropInteraction.cs` | Object examination with descriptive text |
+| `Weapon.cs` | Data for pickable weapons |
 
-## Controlli
+## Controls
 
-| Azione | Tasto |
+| Action | Key |
 |---|---|
-| Movimento / rotazione | W A S D |
-| Corsa | Shift + W |
-| Girata rapida | Q (o indietro + Azione) |
-| Interagisci | E |
-| Mira / Spara | Tasto destro / Tasto sinistro del mouse |
-| Inventario | Tab |
-| Pausa | Esc |
+| Move / Rotate | W A S D |
+| Run | Shift + W |
+| Quick turn | Q (or Back + Action) |
+| Interact | E |
+| Aim / Shoot | Right / Left mouse button |
+| Inventory | Tab |
+| Pause | Esc |
 
-## Tecnologie
+## Tech
 
-- Unity [6.000.3.5f2] · C#
-- Animator (layer, crossfade, animation event)
-- Fisica Unity (Rigidbody, trigger, OverlapSphere, Raycast)
-- Coroutine per le transizioni della UI
+- Unity 6000.3.5f2 · C#
+- Animator (layers, crossfade, animation events)
+- Unity physics (Rigidbody, triggers, OverlapSphere, Raycast)
+- Coroutines for UI transitions
 
-## Note
+## Notes
 
-Progetto a scopo formativo e di portfolio, non pubblicato. Il repository contiene solo il codice che ho scritto. Gli asset di terze parti non sono inclusi.
+Educational and portfolio project, not released. This repository only contains code I wrote; third-party assets are not included.
 
-## Autore
+## Author
 
 **Giuseppe Vicedomini** – Junior C# Developer | Unity
 📧 g.vicedomini3@libero.it
